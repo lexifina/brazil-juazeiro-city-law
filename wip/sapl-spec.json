@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-juazeiro-city-law",
+ "host": "sapl.juazeiro.ba.leg.br",
+ "city": "Juazeiro",
+ "uf": "BA",
+ "code": "BR-BA-JUAZEIRO",
+ "slug": "brazil-juazeiro-city",
+ "tz": "America/Bahia",
+ "email_domain": "juazeiro.ba.leg.br",
+ "laws": true
+}

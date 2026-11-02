@@ -1,0 +1,912 @@
+{
+ "country": {
+  "code": "BR-BA-JUAZEIRO",
+  "name": "Juazeiro",
+  "slug": "brazil-juazeiro-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Juazeiro (SAPL)",
+   "email": "sapl@juazeiro.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Juazeiro, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.juazeiro.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Juazeiro, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Juazeiro, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.juazeiro.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "14 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-03339": {
+   "label": "Lei nº 3.339, de 12 de agosto de 2026",
+   "title": "Altera o art. 6º da Lei Municipal nº 3.151, de 7 de dezembro de 2023, que autoriza o Poder Executivo a contratar operação de crédito com o Banco do Brasil S.A., com a garantia da União, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-12",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2815",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03338": {
+   "label": "Lei nº 3.338, de 12 de agosto de 2026",
+   "title": "Altera dispositivos da Lei Municipal nº 3.273, de 25 de agosto de 2025, que cria, no âmbito municipal, o Programa de Intercâmbio Cultural Internacional \"Juazeiro Pelo Mundo\", e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-12",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2813",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03336": {
+   "label": "Lei nº 3.336, de 31 de julho de 2026",
+   "title": "Dispõe sobre a alteração da Lei Municipal nº 2.467, de 07 de julho de 2014, de reestruturação do Conselho Municipal de Segurança Alimentar e Nutricional - COMSEA e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03327": {
+   "label": "Lei nº 3.327, de 25 de junho de 2026",
+   "title": "Institui o Programa Municipal de Popularização da Ciência, Tecnologia e Inovação - Pop Ciência Juazeiro, no âmbito do Município de Juazeiro-BA, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-25",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2814",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03326": {
+   "label": "Lei nº 3.326, de 10 de junho de 2026",
+   "title": "Institui o Auxilio Uniforme, a ser pago em pecúnia aos servidores ocupantes do cargo de Guarda Civil Municipal de Juazeiro/BA, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-10",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2798",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03325": {
+   "label": "Lei nº 3.325, de 8 de junho de 2026",
+   "title": "Denomina \"JUDITH DOS SANTOS\", a EMEI - Escola Municipal de Educação Infantil, localizada no Bairro Novo Encontro, Municipio de Juazeiro, Bahia.",
+   "kind": "law",
+   "enacted": "2026-06-08",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2799",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03324": {
+   "label": "Lei nº 3.324, de 8 de junho de 2026",
+   "title": "Denomina \"ASHILA GABRIELE BOMFIM MENDES\" a antiga escola ECCOS, situada no bairro Piranga no Município Juazeiro Bahia.",
+   "kind": "law",
+   "enacted": "2026-06-08",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2797",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03323": {
+   "label": "Lei nº 3.323, de 2 de junho de 2026",
+   "title": "Altera dispositivos da Lei Municipal nº 2.576, de 15 de dezembro de 2015, referente ao Conselho Municipal de Defesa dos Direitos da Mulher CMDDM.",
+   "kind": "law",
+   "enacted": "2026-06-02",
+   "published": "2026-06-02",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2796",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03322": {
+   "label": "Lei nº 3.322, de 13 de maio de 2026",
+   "title": "Realiza repristinação expressa das Leis Municipais nº 3.284, de 30 de outubro de 2025, e nº 3.251, de 19 de fevereiro de 2025, que instituem Programas de Parcelamento Incentivado no âmbito da Autarquia Municipal de Abastecimento AMA e do Serviço de Agua e Saneamento Ambiental SAAE, nos termos do art. 2 § 3º, do Decreto-Lei nº 4.657, de 04 de setembro de 1942 (LINDB), e da outras providências",
+   "kind": "law",
+   "enacted": "2026-05-13",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2789",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03321": {
+   "label": "Lei nº 3.321, de 12 de maio de 2026",
+   "title": "Dispõe sobre a denominação da Unidade de Saúde do NH4 São José, e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2791",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03320": {
+   "label": "Lei nº 3.320, de 12 de maio de 2026",
+   "title": "Dispõe sobre a vedação da nomeação para cargos públicos de pessoas condenadas pela Lei Maria da Penha e crimes de feminicidio no âmbito do Municipio de Juazeiro BA, institui a obrigatoriedade de divulgação semanal dos canais de demincia nas redes oficiais, e då outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2792",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03319": {
+   "label": "Lei nº 3.319, de 12 de maio de 2026",
+   "title": "Dispõe sobre a alteração da denominação do Colégio Manoel Gomes Martins, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2790",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03318": {
+   "label": "Lei nº 3.318, de 5 de maio de 2026",
+   "title": "Dispõe sobre a desafetação de trecho de via pública e saat destinação à ampliação da Escola Municipal Iracy Nunes, localizada no Distrito de humotinga, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-05",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2788",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03314": {
+   "label": "Lei nº 3.314, de 23 de março de 2026",
+   "title": "Dispõe sobre a vedação da nomeação para cargos públicos de pessoas condenadas pela Lei Maria da Penha e crimes de feminicídio no âmbito do Município de Juazeiro-BA, institui a obrigatoriedade de divulgação semanal dos canais de denúncia nas redes oficiais, e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": null,
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2738",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-03339",
+   "short": "Lei 3339/2026",
+   "title": "Lei nº 3.339, de 12 de agosto de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2815",
+   "first_law": "lei-2026-03339",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-12",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2815/altera_o_art._6o_da_lei_municipal_no_3.151_de_7_de_dezembro_de_2023_que_autoriza_o_poder_executivo_a_contratar.pdf",
+     "sha256": "5886a35f7a441bc858897cfc2b3c0e74784e79033946d3b558694756841534c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.339, DE 12 DE AGOSTO DE 2026 LEI Nº 3.339/2026 Altera o art. 6º da Lei Municipal nº 3.151, de 7 de dezembro de 2023, que autoriza o Poder Executivo a contratar operação de crédito com o Banco do Brasil S.A., com a garantia da União, e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais, na conformidade do art. 61, incisos V e XVIII, da Lei Orgânica do Município, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 6º da Lei Municipal nº 3.151, de 7 de dezembro de 2023, passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para pagamento do principal, juros, tarifas bancárias e demais encargos financeiros e despesas da operação de crédito, fica o Poder Executivo autorizado a indicar, no contrato a ser celebrado, conta-corrente de titularidade da Prefeitura Municipal de Juazeiro/BA, em que são efetuados os créditos dos recursos do Fundo de Participação dos Municípios - FPM, para debitar os montantes necessários às amortizações e ao pagamento final da dívida, nos prazos contratualmente estipulados. (NR)\nParágrafo único. Fica dispensada a emissão da nota de empenho para a realização das despesas a que se refere este artigo, nos termos do § 1º do art. 60 da Lei Federal nº 4.320, de 17 de março de 1964. (NR)\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 12 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.339, de 12 de agosto de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03338",
+   "short": "Lei 3338/2026",
+   "title": "Lei nº 3.338, de 12 de agosto de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2813",
+   "first_law": "lei-2026-03338",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-12",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2813/altera_dispositivos_da_lei_municipal_no_3.273_de_25_de_agosto_de_2025_que_cria_no_ambito_municipal_o_programa_de_intercambio.pdf",
+     "sha256": "d081cd310f4986560771599e8eedb9623420d62bf1cb4ff0c16fa33561767af3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.338/2026, 12 DE AGOSTO DE 2026 LEI Nº 3.338/2026 Altera dispositivos da Lei Municipal nº 3.273, de 25 de agosto de 2025, que cria, no âmbito municipal, o Programa de Intercâmbio Cultural Internacional \"Juazeiro Pelo Mundo\", e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput do art. 10 da Lei Municipal nº 3.273, de 25 de agosto de 2025, passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Os estudantes intercambistas permanecerão no país de destino por período de até 4 (quatro) semanas, conforme a modalidade do Programa, acompanhados por monitores designados pela Secretaria Municipal de Educação para fins de orientação, supervisão e apoio pedagógico durante a execução do Programa, observados os seguintes critérios: (NR) ........................................................................................................................................................................\nArt. 2º Fica acrescido o parágrafo único ao art. 11 da Lei Municipal nº 3.273, de 25 de agosto de 2025, com a seguinte redação:\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 ............................................................................................................................................................\n........................................................................................................................................................................\nParágrafo único. Os monitores designados pela Secretaria Municipal de Educação para acompanhar os estudantes participantes do Programa de Intercâmbio Cultural Internacional \"Juazeiro Pelo Mundo\" farão jus aos benefícios previstos nos incisos I, II e III deste artigo, durante o período da missão internacional.\" (AC)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 12 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.338, de 12 de agosto de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03336",
+   "short": "Lei 3336/2026",
+   "title": "Lei nº 3.336, de 31 de julho de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2812",
+   "first_law": "lei-2026-03336",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-31",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2812/dispoe_sobre_a_alteracao_da_lei_municipal_no_2.467_de_07_de_julho_de_comsea.pdf",
+     "sha256": "64be4b91544964a3dcfbe6954e725582807d1f78494d686d19887b36622568e0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.336, DE 31 DE JULHO DE 2026 LEI Nº 3.336/2026 Dispõe sobre a alteração da Lei Municipal nº 2.467, de 07 de julho de 2014, de reestruturação do Conselho Municipal de Segurança Alimentar e Nutricional - COMSEA e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica alterado o art. 4º e revogados os incisos I e II da Lei Municipal nº 2.467, de 7 de julho de 2014, passando tudo a vigorar com a seguinte redação:\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O COMSEA será composto por 24 (vinte e quatro) membros titulares e igual número de suplentes, na forma disposta no art. 5º desta Lei: (NR)\nArt. 2º. Fica alterado o art. 5º, renumerado o Parágrafo Único como § 1º e acrescido o § 2º, todos da Lei Municipal nº 2.467/2014, passando a vigorar com a seguinte redação:\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. São representações das instituições governamentais, com direito à indicação de um membro titular e um suplente: (NR)\nI - Secretaria de Desenvolvimento Social, Diversidade, Igualdade Racial e Combate à Fome; (NR) ........................................................................................................................................................................\nIII - Secretaria de Educação; (NR)\nIV - Agência de Desenvolvimento Rural - ADR; (NR)\nV - Secretaria de Meio Ambiente; (NR)\nVI - Secretaria da Mulher e Juventude; (NR)\nVII - Secretaria de Governo, Gestão e Inovação; (AC)\nVIII - Gabinete do Prefeito. (AC).\n§ 1º. Os conselheiros representantes do Poder Executivo deverão ser indicados, no prazo máximo de 60 dias a contar da publicação desta Lei, por suas respectivas instituições. (NR)\n§ 2º. Os titulares representantes do Poder Executivo deverão ser os secretários das pastas elencadas no artigo 5º desta Lei. (AC)\nArt. 3º. Fica acrescentado ao Capítulo IV - Das Disposições Finais e Transitórias o artigo 13-A, com a seguinte redação:\n"
+      },
+      "art-0013-a": {
+       "label": "Art. 13-A",
+       "kind": "article",
+       "text": "Art. 13-A. No prazo máximo de 60 (sessenta) dias, a contar da publicação desta Lei, o COMSEA deverá publicar Edital convocando a escolha de quatro (4) organizações da sociedade civil, para atender o 2/3 da representação da sociedade civil, findando o mandato no mesmo período dos atuais conselheiros nomeados.\nArt. 4º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 31 de julho de 2026.\nMARCOS ANDREI SOUZA GONÇALVES DA SILVA Prefeito Municipal Carlos Eduardo Silva Lopes Procurador-Geral do Município PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03595 ANO 2026 31 DE JULHO DE 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.336, de 31 de julho de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03327",
+   "short": "Lei 3327/2026",
+   "title": "Lei nº 3.327, de 25 de junho de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2814",
+   "first_law": "lei-2026-03327",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-25",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2814/institui_o_programa_municipal_de_popularizacao_da_ciencia_tecnologia_e_inovacao_-_pop_ciencia_juazeiro_no_ambito_do_municipio_de_juazeiro-ba_e_da_outras_providencias..pdf",
+     "sha256": "24dfe2e37d9f3b29d71325a29a0657039d15def95addcc20bfa5950d9fb58df6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.327/2026, DE 25 DE JUNHO DE 2026 LEI Nº 3.327/2026 Institui o Programa Municipal de Popularização da Ciência, Tecnologia e Inovação - Pop Ciência Juazeiro, no âmbito do Município de Juazeiro-BA, e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais, na conformidade do art. 61, inc. IV, da Lei Orgânica do Município, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º. Fica instituído, no âmbito do Município de Juazeiro, o Programa Municipal de Popularização da Ciência, Tecnologia e Inovação - Pop Ciência Juazeiro, com a finalidade de desenvolver a cultura científica, estimular a prática da ciência, tecnologia e inovação e democratizar o acesso ao conhecimento científico como instrumento de promoção da inclusão social, da autonomia, da participação cidadã e do desenvolvimento econômico, social e ambiental da população juazeirense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Programa Pop Ciência Juazeiro será coordenado pela Secretaria Municipal de Educação, podendo atuar de forma articulada com demais órgãos da Administração Pública, instituições de ensino, pesquisa, extensão, inovação e demais políticas públicas correlatas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS OBJETIVOS, PRINCÍPIOS E DIRETRIZES DO PROGRAMA\nArt. 3º. São objetivos do Programa Pop Ciência Juazeiro:\nI - promover a alfabetização e o letramento científico da sociedade juazeirense, com foco prioritário na rede municipal de ensino, abrangendo desde a educação infantil até a Educação de Jovens e Adultos - EJA;\nII - garantir igualdade de oportunidades, acesso e participação de grupos historicamente vulnerabilizados e socialmente sub-representados nas ações de popularização da ciência;\nIII - incentivar e apoiar iniciativas de popularização da ciência que estimulem o uso de tecnologias digitais, promovendo a inclusão digital e a inovação na divulgação científica;\nIV - promover, incentivar e apoiar atividades que estimulem a inovação, a criatividade, a investigação científica e a interdisciplinaridade no ensino e na aprendizagem das ciências;\nV - estimular a formação e o engajamento de crianças, adolescentes, jovens, adultos e idosos por meio do incentivo à participação em feiras de ciências, olimpíadas científicas, hackathons, concursos, projetos de educação e popularização da ciência e mostras científicas;\nVI - implementar ações de educação científica, midiática e digital para enfrentar a desinformação, o negacionismo e a disseminação de notícias falsas;\nVII - desenvolver, estimular, consolidar e reconhecer práticas curriculares territoriais e pedagógicas desenvolvidas nas escolas de Educação Básica que utilizem a ciência como ferramenta para melhorar a aprendizagem dos estudantes;\nVIII - promover, incentivar e fomentar a formação continuada dos professores da rede PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03564 ANO 2026 25 DE JUNHO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04 municipal em educação científica, midiática e tecnológica, capacitando-os para o desenvolvimento de práticas pedagógicas inovadoras e para a divulgação científica;\nIX - articular e integrar as ações de popularização da ciência às diretrizes da política municipal de educação integral, promovendo o uso pedagógico dos espaços científicos e o desenvolvimento de projetos de investigação no tempo educativo ampliado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. São princípios do Programa Pop Ciência Juazeiro:\nI - reflexão crítico-criativa que parte da realidade concreta para a transformação do mundo, valorizando a ciência como instrumento de cidadania;\nII - democratização e socialização do conhecimento científico;\nIII - promoção da inclusão social, acessibilidade e justiça social;\nIV - identidade territorial e articulação em rede;\nV - fortalecimento da interação entre educação científica e educação integral;\nVI - promoção do desenvolvimento sustentável, da convivência com o semiárido e enfrentamento das mudanças climáticas;\nVII - reconhecimento e valorização dos saberes tradicionais;\nVIII - combate à desinformação, ao negacionismo e à disseminação de notícias falsas;\nIX - promoção da equidade de gênero e raça e o combate a todas as formas de discriminação;\nX - intersetorialidade, mediante a articulação integrada entre as políticas públicas municipais;\nXI - estímulo à participação social nos debates acerca da popularização da ciência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Constituem diretrizes para a implementação e execução do Programa Pop Ciência Juazeiro:\nI - fortalecimento das práticas curriculares, integrando as ações de popularização da ciência às possibilidades curriculares da educação básica, com foco no desenvolvimento das aprendizagens e na melhoria dos índices educacionais do Município;\nII - estímulo ao protagonismo estudantil e aos projetos de vida, incentivando a participação de estudantes, especialmente daqueles pertencentes a grupos historicamente excluídos, em feiras de ciências, olimpíadas e clubes de ciência;\nIII - desenvolvimento de processos inovadores de comunicação pública da ciência, utilizando linguagem acessível e tecnologias digitais para promover o engajamento da população e enfrentar a desinformação científica;\nIV - fomento à inovação social e local, estimulando a criação de soluções criativas para problemas do cotidiano juazeirense, especialmente relacionados à convivência com o semiárido;\nV - promoção da interdisciplinaridade e interculturalidade, valorizando a relação entre ciência, arte e saberes tradicionais das comunidades locais;\nVI - promoção da itinerância e interiorização das ações científicas, visando garantir que as atividades de popularização da ciência alcancem as escolas e comunidades dos distritos mais PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03564 ANO 2026 25 DE JUNHO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04 distantes da sede;\nVII - intersetorialidade e articulação em rede, fortalecendo a colaboração entre a Secretaria Municipal de Educação, demais políticas públicas e instituições de ensino superior;\nVIII - apoio à formação continuada dos profissionais da educação em divulgação científica, educação midiática e tecnologias educacionais.\nParágrafo único. As diretrizes previstas neste artigo poderão ser executadas mediante regulamentação do Poder Executivo, observadas as disponibilidades técnicas, administrativas e orçamentárias do Município.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS AÇÕES, DA EXECUÇÃO E DA GESTÃO\nArt. 6º. O Programa Pop Ciência Juazeiro poderá ser desenvolvido por meio de eixos estratégicos e ações integradas voltadas à promoção da educação científica, tecnológica e inovadora no âmbito do Município, incluindo:\nI - implantação, apoio e fortalecimento de espaços científicos, tecnológicos, laboratórios, clubes de ciência, observatórios, parques científicos e iniciativas correlatas;\nII - organização e execução de feiras municipais de ciências, semanas de ciência e tecnologia, mostras científicas, gincanas científicas, festivais e demais eventos de difusão científica;\nIII - promoção de ações de orientação educacional, científica e profissional, bem como visitas técnicas e pedagógicas a universidades, centros de pesquisa e empresas de base tecnológica;\nIV - implementação de projetos interdisciplinares com abordagem STEAM - Ciência, Tecnologia, Engenharia, Artes e Matemática -, bem como incentivo à integração entre linguagens artísticas e científicas para comunicação pública da ciência;\nV - realização de olimpíadas do conhecimento, desafios tecnológicos, ações voltadas à inteligência artificial, hackathons e iniciativas correlatas;\nVI - produção de campanhas de divulgação científica digital e gestão de mídias voltadas à difusão acessível do conhecimento científico;\nVII - estabelecimento de parcerias, convênios e acordos de cooperação técnica com instituições públicas e privadas voltadas ao ensino, pesquisa, inovação e extensão.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. A execução das ações vinculadas ao Programa buscará atuar em sinergia com o Plano Municipal de Educação, integrando estudantes, professores, pesquisadores e comunidade escolar aos eventos e espaços científicos vinculados ao Pop Ciência Juazeiro.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO FINANCIAMENTO E DAS DISPOSIÇÕES FINAIS\nArt. 8º. Compete à Secretaria Municipal de Educação promover a articulação institucional necessária à implementação do Programa Pop Ciência Juazeiro, observadas as diretrizes estabelecidas nesta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. As ações do Programa Pop Ciência Juazeiro poderão ser custeadas por:\nI - recursos provenientes de convênios, acordos de cooperação técnica e demais instrumentos vinculados às áreas de educação, ciência, tecnologia, inovação e cultura;\nPODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03564 ANO 2026 25 DE JUNHO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04 II - dotações orçamentárias próprias do Município;\nIII - recursos oriundos de parcerias e convênios com órgãos estaduais, federais e entidades privadas;\nIV - captação de recursos financeiros por meio da submissão de projetos a editais de fomento estaduais, federais ou internacionais.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A implementação das ações previstas nesta Lei observará a disponibilidade orçamentária e financeira do Município, bem como as disposições da Lei Complementar Federal nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo regulamentará, no que couber, a presente Lei, podendo estabelecer metas, indicadores, critérios de execução e instrumentos de avaliação e monitoramento.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 25 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.327, de 25 de junho de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03326",
+   "short": "Lei 3326/2026",
+   "title": "Lei nº 3.326, de 10 de junho de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2798",
+   "first_law": "lei-2026-03326",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-10",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2798/lei_no_3.326-2026_10_de_junho_de_2026.pdf",
+     "sha256": "3982c223939d0363378ebd36fd03032e5d9816306413b65699edf3f9250572c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.326/2026, 10 DE JUNHO DE 2026 Institui o Auxílio Uniforme, a ser pago em pecúnia aos servidores ocupantes do cargo de Guarda Civil Municipal de Juazeiro/BA, e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, em conformidade com o art. 61, incisos V e XVIII, faz saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Considerada a obrigatoriedade do uso de fardamento prevista no art. 27 da Lei Municipal nº 1.999, de 12 de dezembro de 2008 (Estatuto da Guarda Municipal de Juazeiro/BA), fica instituído o Auxílio Uniforme destinado à aquisição de fardamentos, vestuários, equipamentos de segurança e demais acessórios necessários ao exercício das funções institucionais dos servidores ocupantes do cargo de Guarda Civil Municipal de Juazeiro/BA.\n§1º. O Auxílio Uniforme instituído por esta Lei não afasta a aplicação das disposições constantes do Estatuto da Guarda Municipal de Juazeiro e demais regulamentos internos relativos à padronização, utilização, fiscalização e controle do fardamento, competindo ao Comando da Guarda Civil Municipal e à unidade administrativa responsável pelo controle de material e fardamento a fiscalização, padronização e acompanhamento de sua correta utilização.\n§2º. Para os fins desta Lei, considera-se uniforme o conjunto composto por fardamento, vestuário, acessórios e adereços confeccionados segundo especificações técnicas estabelecidas pela Secretaria de Segurança Cidadã.\n§3º. Os itens integrantes do uniforme, suas características e especificações serão definidos por Portaria da Secretaria de Segurança Cidadã.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A aquisição dos itens previstos nesta Lei observará os critérios estabelecidos em normas internas, portarias ou decretos expedidos pela Inspetoria-Chefe da Guarda Civil Municipal ou pela Secretaria Municipal de Segurança Cidadã, inclusive mediante assinatura de Termo de Compromisso.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O uso do uniforme pelos Guardas Civis Municipais é obrigatório, observadas as normas do Código de Conduta, regulamentos internos e demais atos normativos expedidos pela Secretaria de Segurança Cidadã.\nParágrafo único. O uniforme deverá ser utilizado em perfeitas condições de conservação, apresentação e identificação funcional.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Auxílio Uniforme:\nI - não se incorpora ao vencimento do servidor;\nII - não integra a base de cálculo de quaisquer vantagens ou benefícios;\nPODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03551 ANO 2026 10 DE JUNHO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04 III - possui natureza transitória e indenizatória, observada a legislação aplicável;\nIV - não se sujeita à incidência de encargos trabalhistas ou previdenciários, na forma da legislação vigente;\nV - não poderá sofrer descontos não autorizados em lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. A concessão do Auxílio Uniforme será efetivada mediante crédito em folha de pagamento e ocorrerá em duas etapas, sendo a primeira parcela paga em maio e a segunda em junho do exercício correspondente, ressalvadas situações excepcionais.\n§1º. O auxílio não será cumulativo.\n§2º. O servidor beneficiado deverá utilizar os recursos exclusivamente para aquisição dos itens previstos nesta Lei.\n§3º. Os servidores beneficiados deverão apresentar prestação de contas, mediante notas fiscais e comprovação dos itens adquiridos, até o último dia útil do mês de agosto de cada exercício.\n§4º. Não ocorrendo a prestação integral de contas no prazo previsto, o saldo remanescente será descontado em folha no mês de dezembro.\n§5º. Em caso de extravio, destruição ou dano devidamente apurados, poderá o servidor solicitar ressarcimento, limitado a até 30% do valor excedente ao benefício recebido.\n§6º. Aos integrantes do Pelotão Feminino e da Banda Marcial poderá ser autorizado ressarcimento destinado à aquisição de fardamento de gala, limitado a até 50% (cinquenta por cento) do valor recebido para a farda ordinária.\n§7º. Os casos excepcionais serão decididos pela Secretaria de Segurança Cidadã e Inspetoria-Chefe, ouvida a Secretaria da Fazenda.\n§8º. A prestação de contas será submetida à análise da unidade administrativa competente, podendo ser instaurado procedimento administrativo para apuração de irregularidades.\n§9º. Constatada utilização indevida dos recursos, apresentação de documentação inidônea ou desvio de finalidade, o beneficiário ficará sujeito ao ressarcimento integral ao erário, sem prejuízo das sanções administrativas, civis e penais cabíveis.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Fica estabelecido o valor de R$ 2.756,00 (dois mil, setecentos e cinquenta e seis reais), a título de Auxílio Uniforme, destinado aos beneficiários desta Lei, observadas as disposições da Lei Complementar Federal nº 101, de 4 de maio de 2000, e as dotações orçamentárias consignadas no orçamento vigente.\n§1º. O valor do Auxílio Uniforme poderá ser atualizado anualmente mediante Decreto do Poder Executivo, observado o Índice Nacional de Preços ao Consumidor Amplo - IPCA, desde que PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03551 ANO 2026 10 DE JUNHO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04 haja disponibilidade orçamentária e financeira e sejam atendidos os requisitos previstos na Lei Complementar Federal nº 101, de 4 de maio de 2000.\n§2º. A concessão e a manutenção do benefício observarão a existência de dotação orçamentária suficiente, bem como a compatibilidade com o Plano Plurianual - PPA, a Lei de Diretrizes Orçamentárias - LDO e a Lei Orçamentária Anual - LOA.\n§3º. A atualização prevista no §1º observará, quando exigível, prévia estimativa do impacto orçamentário-financeiro e os demais requisitos legais aplicáveis.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. A implementação e manutenção do Auxílio Uniforme ficam condicionadas à observância dos limites fiscais previstos na Lei Complementar Federal nº 101, de 4 de maio de 2000, especialmente aqueles relacionados às despesas públicas e ao equilíbrio fiscal municipal.\nParágrafo único. A execução da despesa deverá observar os Relatórios de Gestão Fiscal e demais instrumentos de acompanhamento orçamentário e financeiro.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. O descumprimento das obrigações previstas nesta Lei sujeitará o servidor às penalidades previstas na Lei Municipal nº 1.999, de 12 de dezembro de 2008 (Estatuto da Guarda Municipal de Juazeiro/BA).\n§1°. Para os fins do disposto neste artigo, sem prejuízo das demais infrações previstas na legislação municipal aplicável, especialmente no Estatuto da Guarda Municipal e no Regime Disciplinar dos Servidores Públicos do Município, constituem infrações disciplinares relacionadas à execução desta Lei:\nI - deixar de utilizar vestuários, equipamentos ou acessórios necessários ao desempenho das funções institucionais, salvo nas hipóteses expressamente autorizadas por ato normativo ou por superior hierárquico competente;\nII - deixar de empregar o zelo necessário à manutenção do adequado estado de conservação dos uniformes, equipamentos, acessórios e demais itens vinculados ao exercício das atividades funcionais, ressalvadas as hipóteses de desgaste natural ou dano decorrente do exercício regular das atribuições institucionais, devidamente apurado em procedimento administrativo próprio;\nIII - utilizar os recursos recebidos a título de Auxílio Uniforme em finalidade diversa daquela prevista nesta Lei;\nIV - deixar de apresentar a prestação de contas nos prazos e condições estabelecidos nesta Lei e nos atos regulamentares pertinentes;\nV - praticar condutas incompatíveis com os deveres funcionais que possam comprometer a imagem institucional e a credibilidade da Guarda Civil Municipal.\n§2º. As condutas previstas neste artigo sujeitarão o servidor às penalidades cabíveis, PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03551 ANO 2026 10 DE JUNHO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04 observadas a natureza e a gravidade da infração, os danos eventualmente causados ao erário, a reincidência, as circunstâncias agravantes e atenuantes e os antecedentes funcionais do servidor, assegurados o contraditório e a ampla defesa.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Fica vedada a percepção do Auxílio Uniforme pelos Guardas Civis Municipais afastados para exercício de cargo em comissão em outro município ou cedidos para órgãos estranhos à Administração Municipal.\nParágrafo único. Excetua-se o ocupante de função de chefia que permaneça sujeito à obrigatoriedade do uniforme.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O servidor beneficiado que vier a desligar-se do serviço público deverá devolver os itens de identificação funcional, distintivos e equipamentos institucionais reutilizáveis, conforme regulamento, constituindo-se essa providência requisito para conclusão do respectivo processo administrativo.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. As peças desgastadas, danificadas ou inutilizadas deverão ser encaminhadas à unidade administrativa competente para controle e descarte.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As despesas decorrentes desta Lei correrão à conta de dotações próprias consignadas no orçamento vigente, especialmente:\nI - Unidade Orçamentária: 23.23.000 - Secretaria de Segurança Cidadã;\nII - Ação: 06.122.003.2123 - Manutenção da Guarda Municipal;\nIII - Elemento de Despesa: 3.3.90.19.00 - Auxílio-Fardamento;\nIV - Fonte de Recurso: 1.500 - Recursos não Vinculados de Impostos.\nParágrafo único. A execução financeira observará a estimativa de impacto orçamentário-financeiro elaborada para o exercício corrente e os dois subsequentes.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os casos omissos serão resolvidos pela Secretaria de Segurança Cidadã, por intermédio do Comando da Guarda Civil Municipal.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Na hipótese de alteração de nomenclatura dos órgãos mencionados nesta Lei, considerar-se-ão automaticamente substituídos pelos respectivos sucessores.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Aplicam-se subsidiariamente, no que couber, as normas estaduais, federais e o Estatuto dos Servidores Públicos do Município de Juazeiro/BA (Lei Municipal nº 1.460, de 19 de novembro de 1996).\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Integra a presente Lei o Anexo Único - Especificações Básicas do Uniforme da Guarda Civil Municipal de Juazeiro/BA.\nParágrafo único. O Anexo Único desta Lei complementa as disposições do art. 28 da Lei PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03551 ANO 2026 10 DE JUNHO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04 Municipal nº 1.999, de 12 de dezembro de 2008 (Estatuto da Guarda Municipal de Juazeiro/BA).\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O Auxílio Uniforme instituído por esta Lei aplica-se exclusivamente aos ocupantes do cargo efetivo de Guarda Civil Municipal, não se estendendo automaticamente a outras categorias de servidores municipais, salvo previsão legal específica.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 10 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.326, de 10 de junho de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03325",
+   "short": "Lei 3325/2026",
+   "title": "Lei nº 3.325, de 8 de junho de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2799",
+   "first_law": "lei-2026-03325",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-08",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2799/lei_no_3.325-2026_de_08_de_junho_de_2026.pdf",
+     "sha256": "917f550cd782cbd6d9427a0251f0746b5a225388b9379c1281df1020439d9444",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.325/2026, DE 08 DE JUNHO DE 2026 Denomina \"JUDITH DOS SANTOS\", a EMEI - Escola Municipal de Educação Infantil, localizada no Bairro Novo Encontro, Município de Juazeiro, Bahia.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica denominada de \"JUDITH DOS SANTOS\" a Escola Municipal de Educação Infantil situada no Bairro Novo Encontro, no Município de Juazeiro/BA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. É parte integrante desta Lei, em obediência os termos da Lei Complementar nº 05/2010, os seguintes documentos:\nI - certidão de óbito da homenageada;\nII - croqui e localização;\nIII - biografia da homenageada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 08 de junho de 2026.\nMARCOS ANDREI SOUZA GONÇALVES DA SILVA Prefeito Municipal Carlos Eduardo Silva Lopes Procurador-Geral do Município PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03549 ANO 2026 08 DE JUNHO DE 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.325, de 8 de junho de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03324",
+   "short": "Lei 3324/2026",
+   "title": "Lei nº 3.324, de 8 de junho de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2797",
+   "first_law": "lei-2026-03324",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-08",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2797/lei_no_3.324-2026_de_08_de_junho_de_2026.pdf",
+     "sha256": "50a56bbb505ab6f734b80302e04fdb1b2be40e9804f2621b182119b710d27444",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.324/2026, DE 08 DE JUNHO DE 2026 Denomina \"ASHILA GABRIELE BOMFIM MENDES\" a antiga escola ECCOS, situada no bairro Piranga no Município Juazeiro Bahia.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica denominada \"Ashila Gabriele Bomfim Mendes\" a Escola Municipal, situada no Município de Juazeiro Bahia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. É parte integrante desta Lei, em obediência os termos da Lei Complementar nº 05/2010, os seguintes documentos:\nI - certidão de óbito da homenageada;\nII - croqui e localização;\nIII - biografia da homenageada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 08 de junho de 2026.\nMARCOS ANDREI SOUZA GONÇALVES DA SILVA Prefeito Municipal Carlos Eduardo Silva Lopes Procurador-Geral do Município PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03549 ANO 2026 08 DE JUNHO DE 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.324, de 8 de junho de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03323",
+   "short": "Lei 3323/2026",
+   "title": "Lei nº 3.323, de 2 de junho de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2796",
+   "first_law": "lei-2026-03323",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-02",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2796/lei_no_3.323-2026_de_02_de_junho_de_2026.pdf",
+     "sha256": "dc894d5f21c264fa48c3629e5e096c01934da0695ab2e112ff4a64e6a2ec9e6d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.323/2026, DE 02 DE JUNHO DE 2026 LEI Nº 3.323/2026 Altera dispositivos da Lei Municipal nº 2.576, de 15 de dezembro de 2015, referente ao Conselho Municipal de Defesa dos Direitos da Mulher - CMDDM.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Os artigos 1º, 3º, 4º e 10 e respectivos parágrafos indicados abaixo da Lei Municipal 2.576, de 15 de dezembro de 2015, passam a vigorar com a seguinte redação:\nArt. 1º. Fica criado o Conselho Municipal de Defesa dos Direitos das Mulheres - CMDDM, órgão deliberativo, fiscalizar e consultivo, vinculado à Secretaria da Mulher e Juventude, com a finalidade de: (NR) ........................................................................................................................................................................\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Compete ao Conselho Municipal de Defesa dos Direitos das Mulheres - CMDDM: (NR)\nII - formular a Política e deliberar o Plano Municipal de Políticas para Mulheres, a partir de diretrizes e princípios aprovados pelo Conselho e de acordo com os Planos Estadual e Nacional de Políticas para Mulheres; (NR) ........................................................................................................................................................................\nXIV - promover atividades que objetivem a defesa dos direitos das mulheres, a eliminação da discriminação e a plena integração das mulheres na vida social, econômica, política e cultural, em conformidade com os Plano Nacional, Estadual e Municipal para mulheres. (AC)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º .............................................................................................................................................................\n........................................................................................................................................................................\nII - Mesa Diretora, composta por Presidente, Vice-presidente e duas conselheiras, garantindo-se a paridade, todos eleitos na primeira reunião de cada mandato; (NR) ........................................................................................................................................................................\n§ 3º. As funções da Mesa Diretora serão definidas no Regimento Interno do CMDDM. (NR)\n§ 4º. O CMDDM contará com uma Assessora Executiva, que corresponde ao cargo de Secretária Executiva na estrutura administrativa da Prefeitura Municipal, indicada pela Secretaria a qual a Casa dos Conselhos está vinculada e que, após aprovação pelo CMDDM, será nomeada pelo Prefeito Municipal. (NR) ........................................................................................................................................................................\n§ 6º. A Assessoria Jurídica e Contábil, bem como outros profissionais necessários para que o CMDDM cumpra sua missão institucional serão aqueles integrantes da estrutura administrativa da Casa dos Conselhos. (AC)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Conselho Municipal de Defesa dos Direitos das Mulheres - CMDDM, constituído por representantes do Poder Público e de Organizações da Sociedade Civil - OSC tem a seguinte composição: (NR)\nI - 01 (um) representante de cada órgão municipal a ser indicado: (NR)\na) Secretaria de Educação; (NR)\nb) Secretaria de Saúde; (NR)\nc) Secretaria de Desenvolvimento Social, Diversidade, Igualdade Racial e Combate à Fome; (NR)\nd) Secretaria de Cultura, Turismo e Esportes; (NR)\ne) Secretaria da Mulher e Juventude; (NR)\nf) Secretaria de Segurança Cidadã, através da Guarda Municipal. (NR)\nII - 02 (dois) representantes da Segurança Pública do Estado a ser indicado: (NR)\na) Delegacia Especial de Atendimento à Mulher - DEAM; (AC) ........................................................................................................................................................................\ni) Policia Militar do Estado da Bahia. (AC)\nIII - 09 (nove) representantes de Organizações da Sociedade Civil - OSC, que atuam na defesa dos direitos das mulheres, organização de trabalhadoras urbana e do campo, movimentos negros, comunidades tradicionais, sindicatos, conselhos de classe profissional. (NR)\nIV - 01 (um) representante do segmento acadêmico, público ou privado, que comprove atuação na temática das mulheres. (AC)\n§ 1º. Os representantes dos incisos I e II serão indicados através de oficio pelos titulares desses Órgãos. (NR)\n§ 2º. Os representantes da sociedade civil de que trata o inciso II, bem como o citado no inciso IV, do caput deste PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03544 ANO 2026 02 DE JUNHO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04 artigo, serão eleitos em assembleia específica convocada especialmente para esta finalidade. (NR) ........................................................................................................................................................................\n§ 4º. O Regimento Interno do CMDDM disciplinará as normas e os procedimentos relativos à eleição das organizações da sociedade civil e do segmento acadêmico, que comporão a sua estrutura. (NR) ........................................................................................................................................................................\n§ 7º. O mandato dos representantes da sociedade civil e do segmento acadêmico junto CMDDM será de 02 (dois) anos, admitida a recondução por meio de uma nova eleição. (NR) ........................................................................................................................................................................\n§ 9º. Os membros do Conselho e seus respectivos suplentes serão nomeados pelo Prefeito Municipal. (NR)\n§ 10. A função de membro do Conselho Municipal de Defesa dos Direitos das Mulheres - CMDDM é considerada de interesse público relevante e não será remunerada. (NR)\n§ 11. O Conselho reunir-se-á de forma ordinária uma vez por mês, conforme calendário aprovado na última Assembleia do ano e de forma extraordinária, conforme dispuser o seu Regimento Interno. (NR)\n§ 12. As reuniões do Conselho serão realizadas com pelo menos maioria simples dos seus membros, devendo o Regimento Interno dispuser sobre quórum mínimo e qualificado para deliberação das matérias. (NR)\n§ 13. Perderá o mandato o conselheiro que faltar a 03 (três) reuniões seguidas ou 05 (cinco) alternadas durante um ano, devendo o Regimento Interno do Conselho disciplinar os procedimentos de perda de mandato. (NR)\n§ 14. Poderão ser convidados a participar das reuniões do CMDDM profissionais e representantes de órgãos públicos dos Poderes Executivo, Legislativo e Judiciário, de instituições privadas e de organizações da sociedade civil, sempre que da pauta constar tema de suas áreas de atuação. (NR)\n§ 15. A posse do CMDDM será em ato público e solene, organizada pela Secretaria à qual a Casa dos Conselhos estiver vinculada. (NR) ........................................................................................................................................................................\n§ 18. O representante dos Órgãos Públicos ou organização da sociedade civil poderá ser substituído, a qualquer tempo, por nova indicação da Instituição que integra o Conselho devendo ser previamente comunicado e justificado para que não haja prejuízo das atividades do Conselho. (NR) ........................................................................................................................................................................\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O FMDDM será gerido pela Secretaria da Mulher e Juventude de acordo com as deliberações do CMDDM. (NR)\n"
+      },
+      "art-0010-a": {
+       "label": "Art. 10A",
+       "kind": "article",
+       "text": "Art. 10A. O FMDDM terá uma gestora indicada pela Secretaria à qual o CMDDM é vinculado administrativamente. (AC)\nArt. 2º. Em todos os artigos que tratam do Conselho Municipal de Defesa da Mulher leia-se Conselho Municipal de Defesa dos Direitos da Mulher - CMDDM.\nArt. 3º. Ficam suprimidos os seguintes artigos e parágrafos:\nI - as alíneas \"a\", \"b\", \"i\" e \"d\" do inciso II, bem como o inciso IV do artigo 3º.\nII - os parágrafos 3º, 8º e 16 do artigo 4º.\nIII - o artigo 7º.\nArt. 4º. Fica expressamente revogada a Lei Municipal 2.888, de 06 de dezembro de 2019.\nArt. 5º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 02 de junho de 2026.\nMARCOS ANDREI SOUZA GONÇALVES DA SILVA Prefeito Municipal Carlos Eduardo Silva Lopes Procurador-Geral do Município PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03544 ANO 2026 02 DE JUNHO DE 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.323, de 2 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03322",
+   "short": "Lei 3322/2026",
+   "title": "Lei nº 3.322, de 13 de maio de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2789",
+   "first_law": "lei-2026-03322",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-13",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2789/lei_no_3.322-2026_de_13_de_maio_de_2026.pdf",
+     "sha256": "0471e3958706235c8649ca96d5fb62323e5facd0de58c09f9da445437f49b041",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.322/2026, DE 13 DE MAIO DE 2026 LEI Nº 3.322/2026 Realiza repristinação expressa das Leis Municipais nº 3.284, de 30 de outubro de 2025, e nº 3.251, de 19 de fevereiro de 2025, que instituem Programas de Parcelamento Incentivado no âmbito da Autarquia Municipal de Abastecimento - AMA e do Serviço de Água e Saneamento Ambiental - SAAE, nos termos do art. 2º, § 3º, do Decreto-Lei nº 4.657, de 04 de setembro de 1942 (LINDB), e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica expressamente repristinada a Lei Municipal nº 3.284, de 30 de outubro de 2025, que institui, no âmbito municipal, o Programa de Parcelamento Incentivado - PPI, destinado à regularização de débitos de concessionários, permissionários, comerciantes ambulantes e transportadores manuais vinculados ao Mercado do Produtor, feiras livres, mercados e Camelódromo, perante a Autarquia Municipal de Abastecimento - AMA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Fica expressamente repristinada a Lei Municipal nº 3.251, de 19 de fevereiro de 2025, que institui, no âmbito municipal, o REFIS ÁGUA - Programa de Estímulo à Regularização Cadastral e de Débitos junto ao Serviço de Água e Saneamento Ambiental - SAAE do Município de Juazeiro, Estado da Bahia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A vigência das Leis Municipais ora repristinadas por esta Lei fica prorrogada até 31 de dezembro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 13 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.322, de 13 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03321",
+   "short": "Lei 3321/2026",
+   "title": "Lei nº 3.321, de 12 de maio de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2791",
+   "first_law": "lei-2026-03321",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2791/lei_no_3.321-2026_de_12_de_maio_de_2026.pdf",
+     "sha256": "92fe0c6df825f7ed70ad26f9df94d14a2aceebbe6540255f545514f535d8268b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.321/2026, DE 12 DE MAIO DE 2026 LEI Nº 3.321/2026 Dispõe sobre a denominação da Unidade de Saúde do NH4 São José, e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, da Lei Orgânica do Município, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica denominada de \"Unidade de Saúde Maria Gonçalves Ferreira (Dona Dinha)\" a Unidade de Saúde localizada na Rua 02, nº 12, Distrito de Itamotinga, no NH4 São José, Município de Juazeiro/BA, CEP: 48920-000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo Municipal adotará as providências necessárias para a identificação da unidade, com a afixação de placa contendo a denominação ora instituída.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 12 de maio de 2026.\nMARCOS ANDREI SOUZA GONÇALVES DA SILVA Prefeito Municipal Carlos Eduardo Silva Lopes Procurador-Geral do Município PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03526 ANO 2026 12 DE MAIO DE 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.321, de 12 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03320",
+   "short": "Lei 3320/2026",
+   "title": "Lei nº 3.320, de 12 de maio de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2792",
+   "first_law": "lei-2026-03320",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2792/lei_no_3.320-2026_de_12_de_maio_de_2026.pdf",
+     "sha256": "f54bda4d7a303c300e0295051c421b6378409b4e4b8ceafbf152355bc0716cf3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.320/2026, DE 12 DE MAIO DE 2026 LEI Nº 3.320/2026 Dispõe sobre a obrigatoriedade de comunicação de ocorrências ou indícios de violência e discriminação em condomínios residenciais e comerciais no Município de Juazeiro e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, da Lei Orgânica do Município, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Ficam os condomínios residenciais e comerciais situados no município de Juazeiro-BA obrigados a comunicar às autoridades competentes a ocorrência ou indícios de:\nI - violência doméstica e familiar contra a mulher;\nII - violência contra crianças e adolescentes;\nIII - violência contra idosos;\nIV - violência contra pessoas com deficiência;\nV - atos de racismo;\nVI - atos de discriminação por orientação sexual ou identidade de gênero.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A comunicação deverá ser realizada à Delegacia de Polícia Civil ou a outros órgãos de segurança pública competentes, preferencialmente especializados no atendimento às vítimas.\n§ 1º. A comunicação deverá ocorrer no prazo máximo de 48 (quarenta e oito) horas, contado do conhecimento do fato.\n§ 2º. Nos casos de ocorrência em andamento ou situação de flagrante risco, a comunicação deverá ser imediata.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A obrigação prevista nesta Lei recai sobre o síndico, administrador ou responsável legal pelo condomínio, sem prejuízo da comunicação por qualquer condômino ou funcionário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Os condomínios deverão afixar, em locais de ampla circulação, cartazes informativos contendo:\nI - a obrigação de comunicação prevista nesta Lei;\nII - telefones e canais de denúncia das autoridades competentes;\nIII - orientações básicas sobre como proceder em casos de suspeita ou ocorrência de violência.\nParágrafo único. Os cartazes deverão possuir tamanho e visibilidade adequados, garantindo fácil leitura pelos moradores e frequentadores.\nPODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03526 ANO 2026 12 DE MAIO DE 2026 Este documento pode ser verificado no endereço eletrônico / https://indap.org.br/ Sistema GedIndap - Atualização diária do sistema - Tipo Programa: GI-07 - Campo de Aplicação: AD-04\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O descumprimento do disposto nesta Lei sujeitará o condomínio às seguintes penalidades:\nI - advertência, na primeira autuação;\nII - multa, a partir da segunda autuação, no valor de R$ 500,00 (quinhentos reais) a R$ 10.000,00 (dez mil reais), a ser fixada conforme a gravidade da infração e a capacidade econômica do condomínio.\nParágrafo único. Os valores arrecadados com as multas poderão ser destinados a programas municipais de proteção às vítimas de violência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6°. O Poder Executivo poderá regulamentar esta Lei no que couber, especialmente quanto aos procedimentos de fiscalização e aplicação de penalidades.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 12 de maio de 2026.\nMARCOS ANDREI SOUZA GONÇALVES DA SILVA Prefeito Municipal Carlos Eduardo Silva Lopes Procurador-Geral do Município PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03526 ANO 2026 12 DE MAIO DE 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.320, de 12 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03319",
+   "short": "Lei 3319/2026",
+   "title": "Lei nº 3.319, de 12 de maio de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2790",
+   "first_law": "lei-2026-03319",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2790/lei_no_3.319-2026_de_12_de_maio_de_2026.pdf",
+     "sha256": "d0dfd9fde48bd67ab2bcbc4130a3180dc483a1726a76070d8eca4a3767146c5c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.319/2026, DE 12 DE MAIO DE 2026 LEI Nº 3.319/2026 Dispõe sobre a alteração da denominação do Colégio Manoel Gomes Martins, e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, da Lei Orgânica do Município, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica alterada a denominação do Colégio Manoel Gomes Martins, localizado na comunidade de Porto de Pedra, Distrito de Mandacaru, Município de Juazeiro/BA, CEP: 56354-500, que passará a denominar-se Colégio Roque Gomes Martins.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo Municipal adotará as providências necessárias para a atualização da denominação em todos os registros oficiais, bem como para a identificação do referido estabelecimento de ensino.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 12 de maio de 2026.\nMARCOS ANDREI SOUZA GONÇALVES DA SILVA Prefeito Municipal Carlos Eduardo Silva Lopes Procurador-Geral do Município PODER EXECUTIVO PREFEITURA MUNICIPAL DE JUAZEIRO-BA A Prefeitura Municipal de Juazeiro, Estado da Bahia, visando a transparência dos seus atos, vem a PUBLICAR:\nEDIÇÃO: 03526 ANO 2026 12 DE MAIO DE 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.319, de 12 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03318",
+   "short": "Lei 3318/2026",
+   "title": "Lei nº 3.318, de 5 de maio de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2788",
+   "first_law": "lei-2026-03318",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2788/lei_no_3.318-2026_05_de_maio_de_2026.pdf",
+     "sha256": "e36c390915e1c1e44f73a8d6d8c5508b5fce37f9de490378aac3cd9f7ffc3f2a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.318/2026, 05 DE MAIO DE 2026 Dispõe sobre a desafetação de trecho de via pública e sua destinação à ampliação da Escola Municipal Iracy Nunes, localizada no Distrito de Itamotinga, e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, consoante dispõe o inciso IV do art. 61 da Lei Orgânica do Município, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo Municipal autorizado a desafetar, passando da categoria de bem público de uso comum do povo para bem de uso especial, o trecho de via pública a seguir descrito:\nI - rua localizada no Distrito de Itamotinga, neste Município, situado entre a Escola Municipal Iracy Nunes e a quadra poliesportiva contígua, com coordenadas georreferenciadas no inciso II desta Lei, consoante exposição nos Anexos I e II, que passam a fazer parte integrante desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O bem público descrito no caput do art. 1º desta Lei fica destinado à ampliação da área da Escola Municipal Iracy Nunes, com a finalidade de integração do espaço escolar à quadra poliesportiva existente, visando ao desenvolvimento de atividades educacionais, esportivas e de convivência.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A desafetação e destinação previstas nesta Lei fundamentam-se no interesse público, especialmente quanto à melhoria da segurança dos alunos e servidores, bem como à otimização do uso do espaço para fins pedagógicos e sociais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica o Poder Executivo autorizado a adotar as medidas administrativas necessárias à efetiva incorporação da área ao patrimônio destinado à unidade escolar, inclusive quanto à adequação física do espaço.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 05 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.318, de 5 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03314",
+   "short": "Lei 3314/2026",
+   "title": "Lei nº 3.314, de 23 de março de 2026",
+   "url": "https://sapl.juazeiro.ba.leg.br/norma/2738",
+   "first_law": "lei-2026-03314",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2026/2738/lei_no_3.314-2026.pdf",
+     "sha256": "27e350e6b29c96ade9b7c711f639f63b043be0e98db13e633b821966f96b383a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.314/2026 Dispõe sobre a vedação da nomeação para cargos públicos de pessoas condenadas pela Lei Maria da Penha e crimes de feminicídio no âmbito do Município de Juazeiro-BA, institui a obrigatoriedade de divulgação semanal dos canais de denúncia nas redes oficiais, e dá outras providências.\nO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, no uso de suas atribuições legais e constitucionais, na conformidade do art. 61, incisos V e XVIII, faço saber que a Câmara Municipal decreta e eu sanciono e promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DA VEDAÇÃO DE NOMEAÇÃO E CONTRATAÇÃO\nArt. 1º.\nFica vedada a nomeação, no âmbito da Administração Pública Direta e Indireta, Autarquias e Fundações do Município de Juazeiro, de pessoas que tiverem sido condenadas, com decisão transitada em julgado, nas condições previstas na Lei Federal nº 11.340, de 07 de agosto de 2006 (Lei Maria da Penha) e na Lei Federal nº 13.104, de 09 de março de 2015 (Lei do Feminicídio).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º.\nA vedação disposta no artigo anterior aplica-se a:\nI - cargos em comissão de livre nomeação e exoneração;\nII - funções de confiança;\nIII - Processos Seletivos Simplificados (REDA) e contratações temporárias;\nIV - aprovação em Concursos Públicos, devendo tal restrição constar expressamente nos editais de abertura.\nParágrafo único. A vedação perdurará até o cumprimento integral da pena ou até que ocorra a reabilitação criminal comprovada judicialmente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nNos editais de licitação e contratos firmados pelo Município de Juazeiro com empresas prestadoras de serviços terceirizados, deverá constar cláusula recomendatória para que as empresas contratadas evitem alocar, nas dependências dos órgãos municipais, funcionários condenados pelos crimes previstos nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA CAMPANHA PERMANENTE DE CONSCIENTIZAÇÃO DIGITAL\nArt. 4º.\nFica instituída a obrigatoriedade de o Poder Executivo Municipal realizar postagens semanais, de caráter educativo e preventivo, em suas redes sociais oficiais (Instagram, Facebook e similares) e site oficial, sobre o combate à violência contra a mulher.\n§ 1º. O conteúdo das publicações deverá focar na:\nI - divulgação dos canais de denúncia (Ligue 180, Ronda Maria da Penha, Delegacia ʥ PODER EXECUTIVO ˃˅ʸʹʸʼˇˈ˅ʴ\u0003ˀˈˁʼʶʼ˃ʴʿ\u0003ʷʸ\u0003ʽˈʴˍʸʼ˅˂ʠʵʴ (', 2 \u0003\u0013\u0016\u0017\u001b\u001a $12\u0003\u0015\u0013\u0015\u0019 \u0015\u0017\u0003'(\u00030$52\u0003'(\u0003\u0015\u0013\u0015\u0019 ʴ\u0003˃˥˘˙˘˜˧˨˥˔\u0003ˀ˨ˡ˜˖˜ˣ˔˟\u0003˗˘\u0003ʽ˨˔˭˘˜˥ˢʟ\u0003ʸ˦˧˔˗ˢ\u0003˗˔\u0003ʵ˔˛˜˔ʟ\u0003˩˜˦˔ˡ˗ˢ\u0003˔\u0003˧˥˔ˡ˦ˣ˔˥̼ ˡ˖˜˔\u0003˗ˢ˦\u0003˦˘˨˦\u0003˔˧ˢ˦ʟ\u0003˩˘ˠ\u0003˔\u0003˃ˈʵʿʼʶʴ˅ʭ ʸ˦˧˘\u0003˗ˢ˖˨ˠ˘ˡ˧ˢ\u0003ˣˢ˗˘\u0003˦˘˥\u0003˩˘˥˜˙˜˖˔˗ˢ\u0003ˡˢ\u0003˘ˡ˗˘˥˘̹ ˢ\u0003˘˟˘˧˥͆ ˡ˜˖ˢ\u0003ʢ\u0003˛˧˧ˣ˦ʭʢʢ˜ˡ˗˔ˣʡˢ˥˚ʡ˕˥ʢ ˆ˜˦˧˘ˠ˔\u0003ʺ˘˗ʼˡ˗˔ˣ\u0003ʠ\u0003ʴ˧˨˔˟˜˭˔̵̹ ˢ\u0003˗˜̳ ˥˜˔\u0003˗ˢ\u0003˦˜˦˧˘ˠ˔\u0003ʠ\u0003ˇ˜ˣˢ\u0003˃˥ˢ˚˥˔ˠ˔ʭ\u0003ʺʼʠʣʪ\u0003ʠ\u0003ʶ˔ˠˣˢ\u0003˗˘\u0003ʴˣ˟˜˖˔̵̹ ˢʭ\u0003ʴʷʠʣʧ Especializada de Atendimento à Mulher - DEAM);\nII - informação sobre os tipos de violência (física, psicológica, moral, sexual e patrimonial);\nIII - divulgação da rede de acolhimento disponível em Juazeiro (CIAM, CRAS, CREAS).\n§ 2º. A produção e veiculação do material informativo serão realizadas pelas equipes de comunicação já existentes na estrutura da Prefeitura, utilizando recursos digitais próprios, sem gerar onerosidade adicional ao erário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS DISPOSIÇÕES FINAIS\nArt. 5º.\nO Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º.\nEsta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL DE JUAZEIRO, ESTADO DA BAHIA, em 23 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.314, de 23 de março de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
