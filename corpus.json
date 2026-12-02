@@ -1,0 +1,21 @@
+{
+ "corpus": "br/bahia/juazeiro/acts",
+ "path": "brazil/bahia/juazeiro/acts",
+ "acts": 14,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Juazeiro (SAPL)",
+ "name": "Juazeiro",
+ "code": "BR-BA-JUAZEIRO",
+ "language": "pt",
+ "coverage": "14 acts, 14 dated versions from 2026-03-23 to 2026-08-12; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2026-03-23",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Câmara Municipal de Juazeiro (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
